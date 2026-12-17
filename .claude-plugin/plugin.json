@@ -3,8 +3,6 @@
   "version": "0.3.0",
   "description": "RunAPI Ideogram V3 skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/ideogram-v3/SKILL.md"
-    }
+    "./skills/ideogram-v3"
   ]
 }
